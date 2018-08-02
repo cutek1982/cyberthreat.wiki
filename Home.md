@@ -25,7 +25,7 @@ Cyberspace: It is a wired or wireless transmission network at the physical layer
 	正常网络节点活动
 访问     **access** –establish logical or physical communication or contact  
 身份验证 **authenticate** –to prove or serve to prove to be real, true, or genuine  
-登录 login  
+登录 **login**退出的相反行为，指向需要表明操作身份的电脑系统内输入自己的身份证明（用户名或帐号）和个人专有证明（密码）并提交给系统，以便系统登记此行为并提供相应的服务和操作权限  
 下载download、  
 控制 control  
 scan – access a set of targets sequentially in order to identify which targets have a specific characteristic  
