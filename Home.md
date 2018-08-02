@@ -40,12 +40,12 @@ scan – access a set of targets sequentially in order to identify which targets
 
 
 ## 3.4.	Target目标
-**account **– a domain of user access on a computer or network which is controlled according to a record of information which contains the user’s account name, password and use restrictions.   
-**process **– a program in execution, consisting of the executable program, the program’s data and stack, its program counter, stack pointer and other registers, and all other information needed to execute the program [Tan92:12, IEEE96:822].   
-**data **– representations of facts, concepts, or instructions in a manner suitable for communication, interpretation, or processing by humans or by automatic means [IEEE96:250]. Data can be in the form of files in a computer’s volatile or non-volatile memory, or in a data storage device, or in the form of data in transit across a transmission medium. component – one of the parts that make up a computer or network [IEEE96:189].   
-**computer **– A device that consists of one or more associated components, including processing units and peripheral units, that is controlled by internally stored programs, and that can perform substantial computations, including numerous arithmetic operations, or logic operations, without human intervention during execution. Note: May be stand alone, or may consist of several interconnected units [IEEE96:192].   
-**network **– an interconnected or interrelated group of host computers, switching elements, and interconnecting branches [IEEE96:683].   
-**internetwork **– a network of networks
+**account**– a domain of user access on a computer or network which is controlled according to a record of information which contains the user’s account name, password and use restrictions.   
+**process**– a program in execution, consisting of the executable program, the program’s data and stack, its program counter, stack pointer and other registers, and all other information needed to execute the program [Tan92:12, IEEE96:822].   
+**data**– representations of facts, concepts, or instructions in a manner suitable for communication, interpretation, or processing by humans or by automatic means [IEEE96:250]. Data can be in the form of files in a computer’s volatile or non-volatile memory, or in a data storage device, or in the form of data in transit across a transmission medium. component – one of the parts that make up a computer or network [IEEE96:189].   
+**computer**– A device that consists of one or more associated components, including processing units and peripheral units, that is controlled by internally stored programs, and that can perform substantial computations, including numerous arithmetic operations, or logic operations, without human intervention during execution. Note: May be stand alone, or may consist of several interconnected units [IEEE96:192].   
+**network**– an interconnected or interrelated group of host computers, switching elements, and interconnecting branches [IEEE96:683].   
+**internetwork**– a network of networks
 
 
 # 4.	网络威胁事件Incident
@@ -73,38 +73,38 @@ define：**attack** – a series of steps taken by an attacker to achieve an una
 阶段、目标、行动
 
 (一)	三阶段划分进入、保持、行动
-Get in （engagement）
+Get in （engagement） 
 突破防御机制进入目标网络、系统
 侦查环境-》寻找并利用漏洞-》获得访问权限-》提升权限-》植入恶意代码-》控制恶意代码展开作业行动
-Stay In （presence）
+Stay In （presence）  
 横向移动扩散
 隐匿作业行为（rootkit）
 实现持久化（重启、补丁、系统更新等依旧掌握控制）
-Act （effect）
+Act （effect）  
 执行功能载荷（窃取数据、拒绝服务、篡改数据、勒索、挖矿）
 在战术层与战略层产生负面影响
 
 (二)	  阶段下的目标
-1)	准备 Preparation
-扫描Sanning
+1)	准备 Preparation  
+扫描Sanning  
 
 2)	交战阶段engagement
 
-漏洞利用exploit 
-投放Delivery:
+漏洞利用exploit  
+投放Delivery:  
 
 3)	存在 Presence
 
-安装执行install/Execution
-内部侦查 Internal Reconnaissance
-提权 Privilege Escalation
-凭证访问 Credential Access
-横向移动Lateral Movement
-持久化Persistence
-命令控制Comand and Control （）C2）
-隐蔽Evasion
+安装执行install/Execution  
+内部侦查 Internal Reconnaissance  
+提权 Privilege Escalation  
+凭证访问 Credential Access  
+横向移动Lateral Movement  
+持久化Persistence  
+命令控制Comand and Control （）C2）  
+隐蔽Evasion  
 
-4)	完成行动Act产生影响 Effect
+4)	完成行动Act产生影响 Effect  
 监控、
 渗漏（窃取）、
 修改（勒索）、
@@ -113,17 +113,18 @@ Act （effect）
 滥用资源Misuse of Resources（挖矿）
 
 
-(三)	 目标下面具体动作
-主要参考CTF结合
+(三)	 目标下面具体动作  
 
-(四)	行为动作参数列表
+  
+
+(四)	行为动作参数列表  
 每个具体行为动作对应的参数
 
-漏洞利用  CVE编号
-邮件链接      URL
-下载          URL
-邮件附件      附件MD5、附件名称
-暴力破解      协议 帐号 密码
+漏洞利用  CVE编号  
+邮件链接      URL  
+下载          URL  
+邮件附件      附件MD5、附件名称  
+暴力破解      协议 帐号 密码  
 
 
 ## 4.3.	攻击工具（Tool）
