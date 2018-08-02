@@ -122,6 +122,7 @@ Act （effect）
 (三)	 目标下面具体动作  
   
 凭证访问 Credential Access  
+   [default password](https://github.com/cutek1982/cyberthreat/wiki/default-password)
    **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly  
 
 
