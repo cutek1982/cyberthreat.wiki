@@ -136,8 +136,10 @@ Act （effect）
 暴力破解      协议 帐号 密码  
 
 
-## 4.3.	攻击工具（Tool）
-名称
+## 4.3.	攻击工具（Attack Tool）
+ 
+Hacking tool A hacking tool is a program designed to assist with hacking, or a piece of software which can be used for hacking purposes.  
+武器，是用于攻击的工具，也因此被用来威慑和防御  
 
 ### 4.3.1.	扫描渗透
 
