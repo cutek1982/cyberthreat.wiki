@@ -9,11 +9,11 @@ Cyberspace: It is a wired or wireless transmission network at the physical layer
 
 # 3.Event
 ## 3.1.define：
-**event **– an action directed at a target which is intended to result in a change of state (status) of the target  
+**event**– an action directed at a target which is intended to result in a change of state (status) of the target  
 
-**action **– a step taken by a user or process in order to achieve a result [IEEE96:11], such as to probe, scan, flood, authenticate, bypass, spoof, read, copy, steal, modify, or delete.  
+**action**– a step taken by a user or process in order to achieve a result [IEEE96:11], such as to probe, scan, flood, authenticate, bypass, spoof, read, copy, steal, modify, or delete.  
 
-**target **– a computer or network logical entity (account, process, or data) or physical entity (component, computer, network or internetwork).   
+**target**– a computer or network logical entity (account, process, or data) or physical entity (component, computer, network or internetwork).   
 
 ## 3.2.	角色
 正常网络用户 User
