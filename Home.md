@@ -23,8 +23,8 @@ Cyberspace: It is a wired or wireless transmission network at the physical layer
 ## 3.3.	action
 
 	正常网络节点活动
-访问 access  establish logical or physical communication or contact  
-身份验证(authenticate),  
+访问     **access** –establish logical or physical communication or contact  
+身份验证 **authenticate** –to prove or serve to prove to be real, true, or genuine  
 登录 login  
 下载download、  
 控制 control  
