@@ -7,14 +7,14 @@ Welcome to the cyberthreat wiki!
 Cyberspace: It is a wired or wireless transmission network at the physical layer. The information layer is based on the integrity, availability, reliability, validity and privacy of information flow, transmission, reception, processing and use. The cognitive layer is based on information semantic analysis. Situational perception consistency, authenticity, correctness, and sharing. The cluster layer is based on the group consciousness formed by the closeness of ethnic groups, geography structure, political structure, cultural homology, outlook on life, and world outlook. Multi-level, integrated composite space
 
 # 3.Event
-##3.1.define：
+## 3.1.define：
 event – an action directed at a target which is intended to result in a change of state (status) of the target  
 
 action – a step taken by a user or process in order to achieve a result [IEEE96:11], such as to probe, scan, flood, authenticate, bypass, spoof, read, copy, steal, modify, or delete.  
 
 target – a computer or network logical entity (account, process, or data) or physical entity (component, computer, network or internetwork).   
 
-##3.2.	角色
+## 3.2.	角色
 正常网络用户
 攻击者
 防御者
@@ -49,9 +49,9 @@ internetwork – a network of networks
 # 4.	网络威胁事件Incident
 
 ## 4.1.	网络攻击 attack
-define：
-属性：攻击设施、网络攻击武器、 受攻击者、受攻击设施、攻击行为、攻击参数、威胁效果目的
-实例：
+define：**attack** – a series of steps taken by an attacker to achieve an unauthorized result  
+属性：攻击设施、网络攻击武器、 受攻击者、受攻击设施、攻击行为、攻击参数、威胁效果目的  
+实例：  
 
 
 	攻击设施
