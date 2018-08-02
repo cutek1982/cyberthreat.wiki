@@ -1,32 +1,34 @@
 Welcome to the cyberthreat wiki!
-# Introduce
+# 1.Introduce
+网络空间威胁涉及到的相关概念，定义，属性，包括环境、用户、活动的定义描述和实际例子，用于对网络威胁进行框架转换和产品测试  
 
-# 2 Cyberspace
+# 2.Cyberspace
 网络空间：是一个在物理层基于有线或无线传输网络，信息层基于信息流动、发送、接收、处理、使用的完整性、可用性、可靠性、有效性、私密性，认知层基于信息语义分析、态势感知的一致性、真实性、正确性、共享性，群集层基于族群价值观、地缘结构、政治架构、文化同源、人生观、世界观等贴近度形成的集团意识组构而成的多维度、多层次、一体化的复合空间。  
 
 Cyberspace: It is a wired or wireless transmission network at the physical layer. The information layer is based on the integrity, availability, reliability, validity and privacy of information flow, transmission, reception, processing and use. The cognitive layer is based on information semantic analysis. Situational perception consistency, authenticity, correctness, and sharing. The cluster layer is based on the group consciousness formed by the closeness of ethnic groups, geography structure, political structure, cultural homology, outlook on life, and world outlook. Multi-level, integrated composite space
 
 # 3.Event
 ## 3.1.define：
-event – an action directed at a target which is intended to result in a change of state (status) of the target  
+**event **– an action directed at a target which is intended to result in a change of state (status) of the target  
 
-action – a step taken by a user or process in order to achieve a result [IEEE96:11], such as to probe, scan, flood, authenticate, bypass, spoof, read, copy, steal, modify, or delete.  
+**action **– a step taken by a user or process in order to achieve a result [IEEE96:11], such as to probe, scan, flood, authenticate, bypass, spoof, read, copy, steal, modify, or delete.  
 
-target – a computer or network logical entity (account, process, or data) or physical entity (component, computer, network or internetwork).   
+**target **– a computer or network logical entity (account, process, or data) or physical entity (component, computer, network or internetwork).   
 
 ## 3.2.	角色
-正常网络用户
-攻击者
-防御者
-网络运营
+正常网络用户 User
+攻击者      Attacker
+防御者      defender
+网络运营    ISP
 ## 3.3.	action
+
 	正常网络节点活动
-访问 access  establish logical or physical communication or contact
-身份验证(authenticate),
-登录 login
-下载download、
-控制 control
-scan – access a set of targets sequentially in order to identify which targets have a specific characteristic
+访问 access  establish logical or physical communication or contact  
+身份验证(authenticate),  
+登录 login  
+下载download、  
+控制 control  
+scan – access a set of targets sequentially in order to identify which targets have a specific characteristic  
 
 	攻击者设施之间
 登录、上传、转发
