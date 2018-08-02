@@ -1,8 +1,10 @@
 Welcome to the cyberthreat wiki!
 # Introduce
 
-# 2 
+# 2 Cyberspace
 网络空间：是一个在物理层基于有线或无线传输网络，信息层基于信息流动、发送、接收、处理、使用的完整性、可用性、可靠性、有效性、私密性，认知层基于信息语义分析、态势感知的一致性、真实性、正确性、共享性，群集层基于族群价值观、地缘结构、政治架构、文化同源、人生观、世界观等贴近度形成的集团意识组构而成的多维度、多层次、一体化的复合空间。  
+
+Cyberspace: It is a wired or wireless transmission network at the physical layer. The information layer is based on the integrity, availability, reliability, validity and privacy of information flow, transmission, reception, processing and use. The cognitive layer is based on information semantic analysis. Situational perception consistency, authenticity, correctness, and sharing. The cluster layer is based on the group consciousness formed by the closeness of ethnic groups, geography structure, political structure, cultural homology, outlook on life, and world outlook. Multi-level, integrated composite space
 
 # 3.Event
 ##3.1.define：
