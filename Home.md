@@ -38,21 +38,20 @@ scan – access a set of targets sequentially in order to identify which targets
 
 
 ## 3.4.	Target目标
-account – a domain of user access on a computer or network which is controlled according to a record of information which contains the user’s account name, password and use restrictions. 
-process – a program in execution, consisting of the executable program, the program’s data and stack, its program counter, stack pointer and other registers, and all other information needed to execute the program [Tan92:12, IEEE96:822]. 
-data – representations of facts, concepts, or instructions in a manner suitable for communication, interpretation, or processing by humans or by automatic means [IEEE96:250]. Data can be in the form of files in a computer’s volatile or non-volatile memory, or in a data storage device, or in the form of data in transit across a transmission medium. component – one of the parts that make up a computer or network [IEEE96:189]. 
-computer – A device that consists of one or more associated components, including processing units and peripheral units, that is controlled by internally stored programs, and that can perform substantial computations, including numerous arithmetic operations, or logic operations, without human intervention during execution. Note: May be stand alone, or may consist of several interconnected units [IEEE96:192]. 
-network – an interconnected or interrelated group of host computers, switching elements, and interconnecting branches [IEEE96:683]. 
-internetwork – a network of networks
+**account **– a domain of user access on a computer or network which is controlled according to a record of information which contains the user’s account name, password and use restrictions.   
+**process **– a program in execution, consisting of the executable program, the program’s data and stack, its program counter, stack pointer and other registers, and all other information needed to execute the program [Tan92:12, IEEE96:822].   
+**data **– representations of facts, concepts, or instructions in a manner suitable for communication, interpretation, or processing by humans or by automatic means [IEEE96:250]. Data can be in the form of files in a computer’s volatile or non-volatile memory, or in a data storage device, or in the form of data in transit across a transmission medium. component – one of the parts that make up a computer or network [IEEE96:189].   
+**computer **– A device that consists of one or more associated components, including processing units and peripheral units, that is controlled by internally stored programs, and that can perform substantial computations, including numerous arithmetic operations, or logic operations, without human intervention during execution. Note: May be stand alone, or may consist of several interconnected units [IEEE96:192].   
+**network **– an interconnected or interrelated group of host computers, switching elements, and interconnecting branches [IEEE96:683].   
+**internetwork **– a network of networks
 
 
 # 4.	网络威胁事件Incident
 
-## 4.1.	网络攻击 attack
+## 4.1.	网络攻击 attack  
 define：**attack** – a series of steps taken by an attacker to achieve an unauthorized result  
 属性：攻击设施、网络攻击武器、 受攻击者、受攻击设施、攻击行为、攻击参数、威胁效果目的  
 实例：  
-
 
 	攻击设施
 攻击者使用的笔记本、搭建的命令控制服务器、下载服务器、邮件帐号等
