@@ -122,7 +122,7 @@ Act （effect）
 (三)	 目标下面具体动作  
   
 凭证访问 Credential Access  
-   [default password](https://github.com/cutek1982/cyberthreat/wiki/default-password)
+   [default password](https://github.com/cutek1982/cyberthreat/wiki/default-password)  A Default Credential vulnerability is a type of vulnerability that is most commonly found to affect the devices like modems, routers, digital cameras, and other devices having some pre-set (default) administrative credentials to access all configuration settings.  
    **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly  
 
 
