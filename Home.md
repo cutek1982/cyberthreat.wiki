@@ -91,6 +91,12 @@ Act （effect）
 2)	交战阶段engagement
 
 漏洞利用exploit  
+水坑攻击  
+黑客会利用软件或系统漏洞，在特定的网站上进行挂马，如果网站管理员在维护系统的时候不小心访问到这些网站，在没有打补丁的前提下，就会被植入木马，也会引发后续的拖库风险。
+邮件钓鱼  
+黑客会利用一些免杀的木马，并将其和一些管理员感兴趣的信息绑定，然后通过邮件发送给管理员，而当网站管理员下载运行后，也会导致服务器植入木马，引发后续的拖库风险。  
+凭证访问 Credential Access  
+
 投放Delivery:  
 
 3)	存在 Presence
@@ -114,8 +120,8 @@ Act （effect）
 
 
 (三)	 目标下面具体动作  
-
   
+  **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly
 
 (四)	行为动作参数列表  
 每个具体行为动作对应的参数
