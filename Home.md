@@ -121,7 +121,9 @@ Act （effect）
 
 (三)	 目标下面具体动作  
   
-  **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly
+凭证访问 Credential Access  
+   **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly  
+
 
 (四)	行为动作参数列表  
 每个具体行为动作对应的参数
