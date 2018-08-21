@@ -126,9 +126,9 @@ Act （effect）
    **Brute Force** a brute-force attack consists of an attacker trying many passwords or passphrases with the hope of eventually guessing correctly  
 
 ### 隐蔽Evasion  
-[Timestomp](https://github.com/cutek1982/cyberthreat/wiki/Timestomp)    is a technique that modifies the timestamps of a file (the modify, access, create, and change times), often to mimic files that are in the same folder. This is done, for example, on files that have been modified or created by the adversary so that they do not appear conspicuous to forensic investigators or file analysis tools
+[Timestomp](https://github.com/cutek1982/cyberthreat/wiki/Timestomp)    is a technique that modifies the timestamps of a file (the modify, access, create, and change times), often to mimic files that are in the same folder. This is done, for example, on files that have been modified or created by the adversary so that they do not appear conspicuous to forensic investigators or file analysis tools  
 
-[Bypasshook](https://github.com/cutek1982/cyberthreat/wiki/Timestomp)   bypass usermode hook，sandbox anylysis
+[Bypasshook](https://github.com/cutek1982/cyberthreat/wiki/bypass-user-mode-hooks)   bypass usermode hook，sandbox anylysis
 
 (四)	行为动作参数列表  
 每个具体行为动作对应的参数
