@@ -130,6 +130,8 @@ Act （effect）
 
 [Bypasshook](https://github.com/cutek1982/cyberthreat/wiki/bypass-user-mode-hooks)   bypass usermode hook，sandbox anylysis
 
+[Privilege Escalation](https://github.com/cutek1982/cyberthreat/wiki/PrivilegeEscalation) 获取系统权限  
+
 (四)	行为动作参数列表  
 每个具体行为动作对应的参数
 
